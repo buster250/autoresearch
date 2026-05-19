@@ -39,6 +39,10 @@ Before starting an experiment, the agent must:
 If any required input would require live credentials or irreversible account
 changes, stop and report the blocker.
 
+Sandbox details live in `docs/trading-experiment-sandbox.md`. That document is
+the source of truth for branch/workspace isolation, allowed paths, automatic
+diff review, contaminated-data guards, and rollback commands.
+
 ## Allowed Edit Scope
 
 Agents may edit only files explicitly assigned for the experiment. Typical
