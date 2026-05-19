@@ -135,3 +135,11 @@ Autoresearch-style agents may propose and evaluate experiments. They must not:
 
 The first version should run one bounded experiment at a time and require human
 review before any change is kept.
+
+## Trading Experiment Loop
+
+The MON-47 experiment-loop design is stored in:
+
+```text
+docs/trading-experiment-loop.md
+```
